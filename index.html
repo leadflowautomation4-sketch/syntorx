@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Syntorx baut AI-Automationen fuer Dienstleister, Berater und kleine Unternehmen, die Leads qualifizieren, Follow-ups uebernehmen und Zeit sparen."
+    />
+    <title>Syntorx | AI Automation & Growth Agency</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Syntorx Startseite">
+        <span class="brand-mark">S</span>
+        <span>Syntorx</span>
+      </a>
+      <nav aria-label="Hauptnavigation">
+        <a href="#angebot">Angebot</a>
+        <a href="#prozess">Prozess</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">AI Automation & Growth Agency</p>
+          <h1>Mehr Kundenanfragen. Weniger manuelle Arbeit.</h1>
+          <p class="hero-copy">
+            Syntorx baut AI-Systeme fuer Dienstleister, Berater und kleine Unternehmen,
+            die Leads qualifizieren, Follow-ups uebernehmen und Prozesse beschleunigen.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#kontakt">Kostenloses Erstgespraech</a>
+            <a class="button secondary" href="#angebot">AI Growth Audit ansehen</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="signal-band" aria-label="Kernnutzen">
+        <div>
+          <strong>Leads</strong>
+          <span>Automatisch erfassen und vorqualifizieren</span>
+        </div>
+        <div>
+          <strong>Follow-ups</strong>
+          <span>Schneller reagieren, weniger Chancen verlieren</span>
+        </div>
+        <div>
+          <strong>Prozesse</strong>
+          <span>Wiederholbare Aufgaben mit AI automatisieren</span>
+        </div>
+      </section>
+
+      <section id="angebot" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Startangebot</p>
+          <h2>AI Growth Audit</h2>
+          <p>
+            In 90 Minuten finden wir heraus, wo AI in deinem Unternehmen sofort
+            Zeit spart, Leads besser verarbeitet und Umsatzpotenzial schafft.
+          </p>
+        </div>
+        <div class="offer-grid">
+          <article class="offer-card featured">
+            <div>
+              <p class="tag">Einstieg</p>
+              <h3>AI Growth Audit</h3>
+              <p class="price">Individuell geplant</p>
+              <p>
+                Analyse von Website, Leadprozess, Kundenkommunikation und
+                konkreten AI-Automation-Moeglichkeiten.
+              </p>
+            </div>
+            <ul>
+              <li>3-5 konkrete Automation-Ideen</li>
+              <li>Aufwand, Nutzen und ROI-Einschaetzung</li>
+              <li>Klare Prioritaet fuer die erste Umsetzung</li>
+              <li>Optionales Umsetzungsangebot von Syntorx</li>
+            </ul>
+            <a class="button primary full" href="#kontakt">Audit anfragen</a>
+          </article>
+
+          <article class="offer-card">
+            <p class="tag">Umsetzung</p>
+            <h3>AI Lead & Automation System</h3>
+            <p>
+              Wir bauen dein System aus Lead-Qualifier, Follow-up-Automation,
+              CRM-Anbindung, Terminbuchung und Reporting.
+            </p>
+            <p class="range">Konzept, Umsetzung und laufende Optimierung</p>
+            <p class="range">Passend zu Ziel, Prozess und Unternehmensgroesse</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="prozess" class="section process-section">
+        <div class="section-heading">
+          <p class="eyebrow">Vorgehen</p>
+          <h2>Vom AI-Potenzial zum laufenden System</h2>
+        </div>
+        <div class="steps">
+          <article>
+            <span>01</span>
+            <h3>Analyse</h3>
+            <p>Wir pruefen deine Leads, Tools, Kommunikation und wiederholbare Aufgaben.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Priorisierung</h3>
+            <p>Du bekommst die Automationen mit dem besten Verhaeltnis aus Aufwand und Nutzen.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Umsetzung</h3>
+            <p>Syntorx baut, testet und optimiert das System fuer deinen Alltag.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="kontakt" class="contact-section">
+        <div>
+          <p class="eyebrow">Kontakt</p>
+          <h2>Bereit fuer dein erstes AI-System?</h2>
+          <p>
+            Schreib uns kurz, was du anbietest und wo aktuell Zeit oder Leads verloren gehen.
+            Wir melden uns mit einer klaren ersten Einschaetzung.
+          </p>
+        </div>
+        <form id="contact-form" action="/api/contact" method="post">
+          <input
+            class="hp-field"
+            name="company_website"
+            type="text"
+            tabindex="-1"
+            autocomplete="off"
+            aria-hidden="true"
+          />
+          <label>
+            Name
+            <input name="name" type="text" placeholder="Dein Name" required />
+          </label>
+          <label>
+            E-Mail
+            <input name="email" type="email" placeholder="du@unternehmen.de" required />
+          </label>
+          <label>
+            Nachricht
+            <textarea name="message" placeholder="Was soll AI bei dir verbessern?" rows="5" required></textarea>
+          </label>
+          <button class="button primary full" type="submit">Anfrage senden</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <span>© 2026 Syntorx</span>
+      <span>AI Automation & Growth Agency</span>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
